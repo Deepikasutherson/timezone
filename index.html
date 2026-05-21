@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>timezone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+<div class="container">
+<h1>TimeZone Display</h1>
+<div class="section">
+    <h2>Current Time in Your Timezone</h2>
+    <div id="current-timezone-display" class="display-box" >  Detecting Location...</div>
+</div>
+<div class="section">
+<h2>Enter address to find timezone</h2>
+<input type="text" id="address-input" placeholder="e.g. 1600 Amphitheatre Parkway, Mountain View, CA ">
+<button onclick="getTimezoneByAddress()">Get Timezone</button>
+<div id="address-timezone-display" class="display-box">Result will appear here..</div>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
